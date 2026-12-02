@@ -720,27 +720,6 @@
       "rights_checked": true
     },
     {
-      "id": "archive-gullivers-travels1939",
-      "title": "Gulliver's Travels (As Viagens de Gulliver)",
-      "original": "Gulliver's Travels (As Viagens de Gulliver)",
-      "description": "",
-      "year": 1939,
-      "duration": 0,
-      "categories": [
-        "classic",
-        "short"
-      ],
-      "url": "https://archive.org/download/gullivers_travels1939/gullivers_travels1939.mp4",
-      "poster": "https://archive.org/services/img/gullivers_travels1939",
-      "license": "USER PROVIDED",
-      "source": "bitinfinitus/public-domain-catalog + Internet Archive",
-      "attribution": "bitinfinitus/public-domain-catalog + Internet Archive",
-      "audio": "الإنجليزية",
-      "rights_basis": "user-attested",
-      "av_checked": true,
-      "rights_checked": true
-    },
-    {
       "id": "archive-lulu-at-the-zoo-1944",
       "title": "Little Lulu: Lulu at the Zoo",
       "original": "Little Lulu: Lulu at the Zoo",
