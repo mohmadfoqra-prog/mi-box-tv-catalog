@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T07:54:33+00:00",
+  "generated_at": "2026-12-30T20:15:11+00:00",
   "sources": {
     "arabic": "https://iptv-org.github.io/iptv/languages/ara.m3u",
     "israeli": "https://iptv-org.github.io/iptv/countries/il.m3u"
@@ -22,7 +22,7 @@
           "url": "http://185.9.2.18/chid_218/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -51,7 +51,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -70,7 +70,7 @@
           "url": "https://cdn-globecast.akamaized.net/live/eds/2m_monde/hls_video_ts_tuhawxpiemz257adfc/2m_monde.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "referrer": "http://www.radio2m.ma/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:134.0) Gecko/20100101 Firefox/134.0"
@@ -96,8 +96,8 @@
           "url": "https://d2qh3gh0k5vp3v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-n6pess5lwbghr/2M_ES.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:34+00:00",
-          "consecutive_failures": 114
+          "checked_at": "2026-12-30T20:15:12+00:00",
+          "consecutive_failures": 115
         }
       ],
       "active": true,
@@ -120,7 +120,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/2m_monde/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -144,7 +144,7 @@
           "url": "https://316hls.wns.live/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -230,7 +230,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -249,7 +249,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -257,7 +257,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -282,7 +282,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -290,7 +290,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -315,7 +315,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -323,7 +323,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -348,7 +348,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_plus/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -356,7 +356,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -381,7 +381,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -389,7 +389,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -414,7 +414,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_4k_avc/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -422,7 +422,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:34+00:00",
+          "checked_at": "2026-12-30T20:15:12+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -447,7 +447,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -519,7 +519,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -572,7 +572,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -663,7 +663,7 @@
           "url": "https://hls.afintl.com/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -687,7 +687,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -716,7 +716,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -735,7 +735,7 @@
           "url": "https://cdn.streamlane.tv/hls/aghanitv/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -764,7 +764,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -783,7 +783,7 @@
           "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -807,7 +807,7 @@
           "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         },
         {
@@ -815,7 +815,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -864,7 +864,7 @@
           "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -888,7 +888,7 @@
           "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -913,7 +913,7 @@
           "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:35+00:00",
+          "checked_at": "2026-12-30T20:15:13+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -937,7 +937,7 @@
           "url": "https://live.kwikmotion.com/alaraby1live/alaraby_abr/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         },
         {
@@ -945,7 +945,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -970,7 +970,7 @@
           "url": "https://live.kwikmotion.com/alaraby2live/alaraby2.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         },
         {
@@ -978,7 +978,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -987,7 +987,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1012,7 +1012,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/4.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1020,8 +1020,17 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
+          "stale_cycles": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/4/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:14+00:00",
+          "consecutive_failures": 1,
           "stale_cycles": 0
         }
       ],
@@ -1045,7 +1054,7 @@
           "url": "https://eazyvwqssi.erbvr.com/alghadtv/alghadtv.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1069,7 +1078,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1077,7 +1086,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -1086,7 +1095,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1111,7 +1120,7 @@
           "url": "https://mn-nl.mncdn.com/alhiwar_live/smil:alhiwar.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1140,7 +1149,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1159,7 +1168,7 @@
           "url": "https://imn-live.esite-lab.com/hls/iraqia-general.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1183,7 +1192,7 @@
           "url": "https://imn-live.esite-lab.com/hls/iraqia-news.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1207,7 +1216,7 @@
           "url": "https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1231,7 +1240,7 @@
           "url": "http://185.105.4.151:8080/_defapp_/ittihad/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1255,7 +1264,7 @@
           "url": "http://185.9.2.18/chid_391/mono.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:36+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1279,7 +1288,7 @@
           "url": "https://live-hls-apps-aja-fa.getaj.net/AJA/01.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1287,7 +1296,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -1296,9 +1305,9 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
-          "stale_cycles": 1
+          "stale_cycles": 2
         }
       ],
       "active": true,
@@ -1321,7 +1330,7 @@
           "url": "https://live-hls-web-aja2-gcp.thehlive.com/AJA2/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:14+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1345,7 +1354,7 @@
           "url": "https://live-hls-apps-ajd-fa.getaj.net/AJD/index.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1353,7 +1362,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1378,7 +1387,7 @@
           "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1386,7 +1395,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1411,7 +1420,7 @@
           "url": "https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1419,7 +1428,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:37+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1444,7 +1453,7 @@
           "url": "https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1452,7 +1461,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -1482,7 +1491,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1506,7 +1515,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1525,7 +1534,7 @@
           "url": "https://streaming.zaytonatube.com:8081/AlMadinatv/almadina21/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1554,7 +1563,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1573,7 +1582,7 @@
           "url": "https://starmenajo.com/hls/almasar/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1597,7 +1606,7 @@
           "url": "https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1621,8 +1630,8 @@
           "url": "http://185.9.2.18/chid_247/index.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
-          "consecutive_failures": 60
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 61
         }
       ],
       "active": true,
@@ -1645,7 +1654,7 @@
           "url": "https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1669,7 +1678,7 @@
           "url": "https://streaming.najah.edu:8443/hls/AlNajah.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1707,7 +1716,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1726,7 +1735,7 @@
           "url": "https://streamer3.premio.link/alqamar/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1750,7 +1759,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/7.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 20
         },
         {
@@ -1758,7 +1767,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:15+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -1767,7 +1776,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -1776,8 +1785,8 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
-          "consecutive_failures": 1,
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 2,
           "stale_cycles": 0
         }
       ],
@@ -1801,8 +1810,17 @@
           "url": "https://media1.livaat.com/static/AL-RASHEED-HD/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://media1.livaat.com/AL-RASHEED-HD/tracks-v1a1/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "free_tv",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -1825,7 +1843,7 @@
           "url": "https://alrayyancdn.vidgyor.com/pub-nooldraybinbdh/liveabr/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1849,7 +1867,7 @@
           "url": "https://alrayyancdn.vidgyor.com/pub-noalrayy3pwz0l/liveabr/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -1873,7 +1891,7 @@
           "url": "https://rotana.hibridcdn.net/rotananet/risala_net-7Y83PP5adWixDF93/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
           "referrer": "https://rotana.net/"
         }
@@ -1898,8 +1916,17 @@
           "url": "https://live.kwikmotion.com/sbrksariyadhradiolive/srpksariyadhradio/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/12/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -1927,7 +1954,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -1946,7 +1973,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/2.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:38+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         },
         {
@@ -1954,8 +1981,17 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
+          "stale_cycles": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/2/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 1,
           "stale_cycles": 0
         }
       ],
@@ -1979,8 +2015,17 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-ksa-now/71ed3aa814c643306c0a8bc4fcc7d17f/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/17/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -2003,7 +2048,7 @@
           "url": "https://amg01480-alshallalfze-alshallal-ono-q0hfg.amagi.tv/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2027,15 +2072,15 @@
           "url": "http://185.9.2.18/chid_144/index.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
-          "consecutive_failures": 60
+          "checked_at": "2026-12-30T20:15:16+00:00",
+          "consecutive_failures": 61
         },
         {
           "url": "https://5d94523502c2d.streamlock.net/home/mystream/playlist.m3u8",
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -2044,7 +2089,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -2069,7 +2114,7 @@
           "url": "https://svs.itworkscdn.net/kablatvlive/kabtv1.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2093,7 +2138,7 @@
           "url": "https://indexforce.com/newshighres/mystream/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2101,7 +2146,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -2126,7 +2171,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/6.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 20
         },
         {
@@ -2134,7 +2179,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -2143,7 +2188,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:16+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -2152,7 +2197,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -2177,7 +2222,7 @@
           "url": "https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2201,7 +2246,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/ALYAUM_TV/HLS/ALYAUM_TV.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:39+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2230,7 +2275,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2254,7 +2299,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2278,7 +2323,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2297,7 +2342,7 @@
           "url": "https://edge.fastpublish.me/live/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2321,7 +2366,7 @@
           "url": "https://assahat.b-cdn.net/Assahat/assahatobs/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2345,7 +2390,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-souriya-tv/e3150760fa5fd62776225433b8c3d406/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2369,7 +2414,7 @@
           "url": "https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_240p/chunks.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2393,7 +2438,7 @@
           "url": "http://live2.alalam.ir/alalam.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2401,7 +2446,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -2426,7 +2471,7 @@
           "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0
         },
         {
@@ -2434,7 +2479,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:17+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -2459,7 +2504,7 @@
           "url": "https://live.alawla.tv/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2483,7 +2528,7 @@
           "url": "https://alfat7-q.com:5443/alsona/streams/096709129419176949609301.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2507,7 +2552,7 @@
           "url": "https://sd343444.vodu.store:3356/live/Alghadeer/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2531,7 +2576,7 @@
           "url": "https://ghaasiflu.online/alhqeqa/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2555,7 +2600,7 @@
           "url": "http://185.9.2.18/chid_423/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:40+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2579,7 +2624,7 @@
           "url": "https://jmc-live.ercdn.net/alistiqama/alistiqama.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2603,7 +2648,7 @@
           "url": "https://ca1.buximedia.com/coa/alkalema/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:18+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -2632,7 +2677,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2665,7 +2710,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2698,7 +2743,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2722,7 +2767,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2755,7 +2800,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2788,7 +2833,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2821,7 +2866,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2854,7 +2899,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2878,7 +2923,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2911,7 +2956,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2935,7 +2980,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -2968,7 +3013,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -3001,7 +3046,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -3020,8 +3065,17 @@
           "url": "https://live.kwikmotion.com/sbrksakhuzamaradiolive/srpkhuzama/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/18/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:18+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -3044,7 +3098,7 @@
           "url": "https://starmenajo.com/hls/almahriah/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3068,7 +3122,7 @@
           "url": "https://ktvlive.online/stream/hls/ch1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3097,7 +3151,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -3121,7 +3175,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -3140,7 +3194,7 @@
           "url": "https://jmc-live.ercdn.net/altaghier/altaghier.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3164,7 +3218,7 @@
           "url": "https://live.kwikmotion.com/syriatv02live/syriatv02.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3188,8 +3242,8 @@
           "url": "https://stream.addresses-sat.com/Alwesam/index.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
-          "consecutive_failures": 4
+          "checked_at": "2026-12-30T20:15:20+00:00",
+          "consecutive_failures": 5
         }
       ],
       "active": true,
@@ -3212,7 +3266,7 @@
           "url": "http://alwifaklive.info:1935/live/myStream/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3235,14 +3289,14 @@
         {
           "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
           "source": "arabic",
-          "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "status": "unknown",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "reachable"
+      "availability": "unverified"
     },
     {
       "id": "ammantv-jo-sd",
@@ -3260,7 +3314,7 @@
           "url": "https://ammantv-live.ercdn.net/ammantvhd/ammantvhd.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3268,7 +3322,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -3294,7 +3348,7 @@
           "url": "http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:41+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3318,7 +3372,7 @@
           "url": "https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3344,7 +3398,7 @@
           "source": "curated",
           "origin": "iptv-org/iptv streams/us.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3352,7 +3406,7 @@
           "source": "curated",
           "origin": "aufannada/streaming animalplanet.m3u8",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3376,8 +3430,8 @@
           "url": "https://cloud.odysee.live/content/f92670235a1ce2bce4cf77671cc4dcc2188baa1d/master.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
-          "consecutive_failures": 3,
+          "checked_at": "2026-12-30T20:15:19+00:00",
+          "consecutive_failures": 4,
           "referrer": "https://odysee.com/"
         }
       ],
@@ -3425,7 +3479,7 @@
           "url": "http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:19+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3449,7 +3503,7 @@
           "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3473,7 +3527,7 @@
           "url": "http://149.100.11.252:8000/play/a065/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:42+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3481,7 +3535,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -3490,7 +3544,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -3515,7 +3569,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3539,7 +3593,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3563,7 +3617,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3587,13 +3641,13 @@
           "url": "https://svs.itworkscdn.net/asharqdiscoverylive/asharqd.smil/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
-          "consecutive_failures": 2
+          "checked_at": "2026-12-30T20:15:20+00:00",
+          "consecutive_failures": 3
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "suspected_unavailable"
     },
     {
       "id": "asharqdocumentary-sa-sd",
@@ -3611,13 +3665,13 @@
           "url": "https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
-          "consecutive_failures": 2
+          "checked_at": "2026-12-30T20:15:20+00:00",
+          "consecutive_failures": 3
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "suspected_unavailable"
     },
     {
       "id": "asharqnews-sa-sd",
@@ -3635,7 +3689,7 @@
           "url": "https://live-news.asharq.com/asharq.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3643,7 +3697,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -3668,8 +3722,8 @@
           "url": "https://svs.itworkscdn.net/asharqradiovlive/asharqradiov/playlist.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
-          "consecutive_failures": 5
+          "checked_at": "2026-12-30T20:15:20+00:00",
+          "consecutive_failures": 6
         }
       ],
       "active": true,
@@ -3692,7 +3746,7 @@
           "url": "https://softverse.b-cdn.net/Assirat/assiratobs/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3717,7 +3771,7 @@
           "url": "https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         },
         {
@@ -3725,7 +3779,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -3755,7 +3809,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -3870,7 +3924,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx010/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -3893,14 +3947,14 @@
         {
           "url": "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=904543",
           "source": "israeli",
-          "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "status": "unknown",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "reachable"
+      "availability": "unverified"
     },
     {
       "id": "babysharktv-us-sd",
@@ -3967,7 +4021,7 @@
           "url": "https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:43+00:00",
+          "checked_at": "2026-12-30T20:15:20+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4020,7 +4074,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4044,7 +4098,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4063,7 +4117,7 @@
           "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraininternational_all/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4087,7 +4141,7 @@
           "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainquran_all/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4111,7 +4165,7 @@
           "url": "https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4135,7 +4189,7 @@
           "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4159,7 +4213,7 @@
           "url": "https://5c7b683162943.streamlock.net/live/ngrp:bahraintvmain_all/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -4236,7 +4290,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4255,7 +4309,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/beautyz/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0
         },
         {
@@ -4263,7 +4317,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -4293,7 +4347,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4317,7 +4371,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4341,7 +4395,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4365,7 +4419,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4389,7 +4443,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4414,7 +4468,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4438,7 +4492,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4462,7 +4516,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4486,7 +4540,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4510,7 +4564,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4534,7 +4588,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4558,7 +4612,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4582,7 +4636,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4606,7 +4660,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4630,7 +4684,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4654,7 +4708,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4678,7 +4732,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4702,7 +4756,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4727,7 +4781,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4751,7 +4805,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4775,7 +4829,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4799,7 +4853,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4823,7 +4877,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4847,7 +4901,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4871,7 +4925,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4895,7 +4949,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4919,7 +4973,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4943,7 +4997,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -4991,7 +5045,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5010,7 +5064,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-big-time-plus/924283f994779a311c1389698ff7e736/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -5268,6 +5322,30 @@
       "availability": "reachable"
     },
     {
+      "id": "canalinfantil-us-sd",
+      "name": "Canal Infantil (1080p)",
+      "logo": "https://i.imgur.com/WGk7MJ3.png",
+      "categories": [
+        "kids"
+      ],
+      "scopes": [
+        "kids_bd"
+      ],
+      "streams": [
+        {
+          "url": "http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/canalinfantil/playlist.m3u8",
+          "source": "kids_bd",
+          "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
+          "status": "restricted_or_unknown",
+          "checked_at": "2026-12-22T15:01:35+00:00",
+          "consecutive_failures": 0
+        }
+      ],
+      "active": true,
+      "missing_cycles": 0,
+      "availability": "unverified"
+    },
+    {
       "id": "cartoonnetwork-pk-sd",
       "name": "Cartoon Network (Pakistan)",
       "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png",
@@ -5308,7 +5386,7 @@
           "url": "http://149.100.11.252:8000/play/a056/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5316,7 +5394,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -5468,7 +5546,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5501,7 +5579,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5534,7 +5612,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5567,7 +5645,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5610,15 +5688,15 @@
           "url": "https://arabic-liveali.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0
         },
         {
           "url": "https://arabic-livews.cgtn.com/hls/LSveq57bErWLinBnxosqjisZ220802LSTefTAS9zc9mpU08y3np9TH220802cd/playlist.m3u8",
           "source": "free_tv",
           "origin": "free_tv",
-          "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "status": "unknown",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 2,
           "stale_cycles": 0
         }
@@ -5644,7 +5722,7 @@
           "url": "https://ch14.tv/live/ch4teendoc/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -5668,7 +5746,7 @@
           "url": "https://edge13.vedge.infomaniak.com/livecast/ik:chadatv/manifest.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5676,7 +5754,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -5685,7 +5763,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -5710,7 +5788,7 @@
           "url": "https://d2xg1g9o5vns8m.cloudfront.net/out/v1/0855d703f7d5436fae6a9c7ce8ca5075/index.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5718,7 +5796,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:21+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -5727,7 +5805,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -5736,7 +5814,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:44+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -5761,7 +5839,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/channel16/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5769,7 +5847,7 @@
           "source": "free_tv",
           "origin": "adeel_israel",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -5794,7 +5872,7 @@
           "url": "https://contact.gostreaming.tv/Con-11/index.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0
         },
         {
@@ -5802,7 +5880,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:22+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -5827,7 +5905,7 @@
           "url": "https://live.channel8.com/Channel8-Kurdish/index.fmp4.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -5928,7 +6006,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -5952,7 +6030,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -6004,7 +6082,7 @@
           "url": "https://fastlive.cctvplus.com/out/v1/8b4721e0e55f41c0b6dc1f62a79f4a2d/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:45+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6028,7 +6106,7 @@
           "url": "https://cnbc-live.akamaized.net/cnbc/master.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6100,7 +6178,7 @@
           "url": "https://d15ds134q59udk.cloudfront.net/out/v1/fbba879221d045598540ee783b140fe2/index.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6148,7 +6226,7 @@
           "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6172,7 +6250,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/daily_drama/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6292,7 +6370,7 @@
           "url": "https://ghaasiflu.online/Dijlah/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6531,14 +6609,14 @@
         {
           "url": "http://5.57.74.130/Disney/index.m3u8",
           "source": "arabic",
-          "status": "unknown",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "reachable"
     },
     {
       "id": "disneychannellatinamerica-ar-center",
@@ -6556,7 +6634,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6580,7 +6658,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6604,7 +6682,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:46+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6628,7 +6706,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:46+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6652,7 +6730,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:46+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6676,7 +6754,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:30+00:00",
+          "checked_at": "2026-12-30T20:15:46+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6705,7 +6783,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -6729,7 +6807,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -6748,7 +6826,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:46+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6772,7 +6850,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6796,7 +6874,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6820,7 +6898,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6844,7 +6922,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6868,7 +6946,7 @@
           "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/master.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0
         },
         {
@@ -6876,7 +6954,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:46+00:00",
+          "checked_at": "2026-12-30T20:15:23+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -6901,7 +6979,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-28T08:07:33+00:00",
+          "checked_at": "2026-12-30T20:15:48+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6930,7 +7008,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -6954,7 +7032,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -6973,7 +7051,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/calcala-live/live/channel10/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -6997,7 +7075,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "unknown",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7026,7 +7104,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7050,7 +7128,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7069,7 +7147,7 @@
           "url": "https://9090video.mobtada.com/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7093,7 +7171,7 @@
           "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania1/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7101,7 +7179,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7126,7 +7204,7 @@
           "url": "https://sw1.tanitweb.net/TunisiaTV/_definst_/watania2/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7134,7 +7212,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:47+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7164,7 +7242,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7183,7 +7261,7 @@
           "url": "https://mn-nl.mncdn.com/elsharq_live/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7212,7 +7290,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7231,8 +7309,8 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "unavailable",
-          "checked_at": "2026-12-28T08:07:32+00:00",
-          "consecutive_failures": 5
+          "checked_at": "2026-12-30T20:15:48+00:00",
+          "consecutive_failures": 6
         }
       ],
       "active": true,
@@ -7255,7 +7333,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/erez_nehederet/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7263,7 +7341,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:24+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7288,8 +7366,8 @@
           "url": "https://jmc-live.ercdn.net/eritreatv/eritreatv.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:49+00:00",
-          "consecutive_failures": 1
+          "checked_at": "2026-12-30T20:15:25+00:00",
+          "consecutive_failures": 2
         }
       ],
       "active": true,
@@ -7312,7 +7390,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-28T08:07:31+00:00",
+          "checked_at": "2026-12-30T20:15:47+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7341,7 +7419,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7365,7 +7443,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7384,7 +7462,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-20T13:19:51+00:00",
+          "checked_at": "2026-12-30T20:15:48+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7408,7 +7486,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx029/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7432,7 +7510,7 @@
           "url": "https://balance.footballii.ir/hls2/ozfest.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7456,7 +7534,7 @@
           "url": "https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7485,7 +7563,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7509,7 +7587,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -7528,7 +7606,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/fomo/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7536,7 +7614,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7561,7 +7639,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/foody/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7569,7 +7647,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7594,7 +7672,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-20T13:19:51+00:00",
+          "checked_at": "2026-12-30T20:15:48+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7618,7 +7696,7 @@
           "url": "https://live.france24.com/hls/live/2037222-b/F24_AR_HI_HLS/master_5000.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:48+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         },
         {
@@ -7626,7 +7704,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -7651,7 +7729,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_comedy/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:25+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7675,7 +7753,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/comedy_2_channel/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7699,7 +7777,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_doco/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7723,7 +7801,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_drama/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7747,7 +7825,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_cooking/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7771,7 +7849,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/imagin_lifestyle/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7795,7 +7873,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_10/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:49+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7819,7 +7897,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_action/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7843,7 +7921,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_comedy/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7868,7 +7946,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_drama/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7892,7 +7970,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_family/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7916,7 +7994,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/feel_good/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7940,7 +8018,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_horror/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:26+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7964,7 +8042,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_israeli_movies/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -7988,7 +8066,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_romance/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8012,7 +8090,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_movies_thriller/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8036,7 +8114,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_channel/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8060,7 +8138,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/free_global/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8084,7 +8162,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "reachable",
-          "checked_at": "2026-12-20T13:19:52+00:00",
+          "checked_at": "2026-12-30T20:15:48+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8108,7 +8186,7 @@
           "url": "https://live.kwikmotion.com/futurelive/ftv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:50+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8132,7 +8210,7 @@
           "source": "kids_bd",
           "origin": "dhrubonai/Free-BD-IPTV/cartoon.m3u",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-20T22:24:06+00:00",
+          "checked_at": "2026-12-30T20:15:48+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8275,14 +8353,14 @@
         {
           "url": "https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8",
           "source": "arabic",
-          "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:51+00:00",
-          "consecutive_failures": 1
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:27+00:00",
+          "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "reachable"
     },
     {
       "id": "halatv-il-sd",
@@ -8302,7 +8380,7 @@
           "url": "https://stream.panet.com/edge/halaTV/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8326,7 +8404,7 @@
           "url": "https://halabtoday-live.lg.mncdn.com/halabtoday/livestream/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8355,7 +8433,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -8422,7 +8500,7 @@
           "url": "https://cdn.cybercdn.live/HidabrootIL/Live97/playlist.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8446,7 +8524,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/13.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0
         },
         {
@@ -8454,8 +8532,17 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:51+00:00",
+          "checked_at": "2026-12-30T20:15:27+00:00",
           "consecutive_failures": 0,
+          "stale_cycles": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/13/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:27+00:00",
+          "consecutive_failures": 1,
           "stale_cycles": 0
         }
       ],
@@ -8484,7 +8571,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -8503,7 +8590,7 @@
           "url": "https://live.i-news.tv/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8529,7 +8616,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         },
         {
@@ -8537,7 +8624,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -8562,7 +8649,7 @@
           "url": "https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8586,7 +8673,7 @@
           "url": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8682,7 +8769,7 @@
           "url": "https://live.presstv.co.uk/hls/ifilmar.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         },
         {
@@ -8690,7 +8777,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -8715,7 +8802,7 @@
           "url": "http://ar.imamhossaintv.com/live/ih2.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:28+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8768,7 +8855,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -8787,7 +8874,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:53+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8811,7 +8898,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv3/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:53+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8835,7 +8922,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv2/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8859,7 +8946,7 @@
           "url": "https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_040/Stream/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8908,7 +8995,7 @@
           "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -8989,8 +9076,17 @@
           "url": "https://live.kwikmotion.com/sbrksajeddahradiolive/srpksajeddahradio/chunks.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:52+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/15/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:29+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -9018,7 +9114,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -9037,7 +9133,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Archive/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:29+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9061,7 +9157,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Comedy/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9085,7 +9181,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Drama/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9109,7 +9205,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/cooking/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9133,7 +9229,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Song/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9157,7 +9253,7 @@
           "url": "https://jrtv-live.ercdn.net/jordansporthd/jordansporthd.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9181,7 +9277,7 @@
           "url": "https://playlist.fasttvcdn.com/pl/cc0blorawy1ibohhrupraa/Tourism/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9205,7 +9301,7 @@
           "url": "https://jrtv-live.ercdn.net/jordanhd/jordanhd.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9229,7 +9325,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/junior/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9237,7 +9333,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9262,7 +9358,7 @@
           "url": "https://edge3.uk.kab.tv/live/tv66-heb-high/playlist.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9286,7 +9382,7 @@
           "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan11/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9294,7 +9390,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9319,7 +9415,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9344,7 +9440,7 @@
           "url": "https://ktvlive.online/stream/hls/ch3.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9392,7 +9488,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9400,7 +9496,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:54+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9449,7 +9545,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/kneset/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9457,7 +9553,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9506,13 +9602,22 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/9.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 20
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/9/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:30+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "suspected_unavailable"
+      "availability": "unverified"
     },
     {
       "id": "ksasports2-sa-sd",
@@ -9530,13 +9635,22 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/10.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 20
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/10/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:30+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "suspected_unavailable"
+      "availability": "unverified"
     },
     {
       "id": "ksasports3-sa-sd",
@@ -9554,13 +9668,22 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/16.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 20
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/16/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:30+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "suspected_unavailable"
+      "availability": "unverified"
     },
     {
       "id": "ksasports4-sa-sd",
@@ -9578,7 +9701,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/17.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:30+00:00",
           "consecutive_failures": 20
         }
       ],
@@ -9602,7 +9725,7 @@
           "url": "https://kwtktv1ta.cdn.mangomolo.com/ktv1/smil:ktv1.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9610,7 +9733,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -9619,7 +9742,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:55+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9644,7 +9767,7 @@
           "url": "https://kwtktvata.cdn.mangomolo.com/ktva/smil:tktva.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9652,7 +9775,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9677,7 +9800,7 @@
           "url": "https://kwtethta.cdn.mangomolo.com/eth/smil:eth.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9685,7 +9808,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9710,7 +9833,7 @@
           "url": "https://kwtkbta.cdn.mangomolo.com/kb/smil:kb.stream.smil/chunklist_b8000000_t64MTA4MHA=.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9718,7 +9841,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -9727,7 +9850,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9752,7 +9875,7 @@
           "url": "https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist_b3500000_t64MTA4MHA=.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9760,7 +9883,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9785,7 +9908,7 @@
           "url": "https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist_b3500000_t64NzIwcA==.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9793,7 +9916,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:31+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9818,7 +9941,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9842,7 +9965,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/KURDSAT_NEWS/HLS/KURDSAT_NEWS.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -9895,12 +10018,12 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
       "id": "lanatv-lb-sd",
-      "name": "Lana TV (576p)",
+      "name": "Lana TV (1080p)",
       "logo": "https://i.imgur.com/xPoycVY.png",
       "categories": [
         "arabic",
@@ -9911,11 +10034,20 @@
       ],
       "streams": [
         {
-          "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
+          "url": "https://cdn.bestream.io/ltv1/ltv1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://cdn.streamlane.tv/hls/ltv/master.m3u8",
+          "source": "free_tv",
+          "origin": "adeel_arabic",
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:32+00:00",
+          "consecutive_failures": 0,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -9962,7 +10094,7 @@
           "url": "http://185.9.2.18/chid_327/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         },
         {
@@ -9970,7 +10102,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -9995,7 +10127,7 @@
           "url": "http://185.9.2.18/chid_521/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10067,7 +10199,7 @@
           "url": "https://cdn-globecast.akamaized.net/live/eds/libya_al_watanya/hls_roku/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10115,8 +10247,8 @@
           "url": "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
-          "consecutive_failures": 48
+          "checked_at": "2026-12-30T20:15:32+00:00",
+          "consecutive_failures": 49
         }
       ],
       "active": true,
@@ -10139,7 +10271,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/logi/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10147,7 +10279,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:54:56+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -10177,7 +10309,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -10196,7 +10328,7 @@
           "url": "https://orkatv.iptvcdn.tv/mcnc_5s_cdn/ROTANA_MPLUS_30FPS_ABR/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10220,7 +10352,7 @@
           "url": "https://htvmada.mada.ps:4443/maannews/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10244,7 +10376,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx019/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10271,7 +10403,7 @@
           "url": "https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/makan/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10295,7 +10427,7 @@
           "url": "https://media2.streambrothers.com:1936/8122/8122/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10319,7 +10451,7 @@
           "url": "https://vmi747311.contaboserver.net/hls/livetv.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10343,7 +10475,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx008/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:32+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10367,7 +10499,7 @@
           "url": "https://platform-iuoamc.uk/iptv/mca-tv/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10391,7 +10523,7 @@
           "url": "http://149.100.11.235:8080/Mazzika/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10415,7 +10547,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1/15cf99af5de54063fdabfefe66adc075/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10439,7 +10571,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-na/eec141533c90dd34722c503a296dd0d8/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:57+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10463,7 +10595,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10487,7 +10619,7 @@
           "url": "http://185.9.2.18/chid_375/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10495,7 +10627,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -10520,7 +10652,7 @@
           "url": "http://185.9.2.18/chid_376/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10528,7 +10660,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -10554,7 +10686,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-3-usa/5d58265a862a476dc7f97694addb5ded/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10578,7 +10710,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-4/24f134f1cd63db9346439e96b86ca6ed/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10602,7 +10734,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-5/ee6b000cee0629411b666ab26cb13e9b/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10626,7 +10758,7 @@
           "url": "http://185.9.2.18/chid_378/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10634,7 +10766,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -10659,7 +10791,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a209255dd2496903764/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10683,7 +10815,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama/2c28a458e2f3253e678b07ac7d13fe71/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10707,7 +10839,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-drama-usa/ea2f5db904aff224b7066e59c7f585a2/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10731,7 +10863,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-iraq/e38c44b1b43474e1c39cb5b90203691e/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10755,7 +10887,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr/956eac069c78a35d47245db6cdbb1575/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:33+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10779,7 +10911,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10803,7 +10935,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-drama/567b703c19ede6598222de81b0e4508b/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10827,7 +10959,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-usa/cd8d40acdab28aac0582faa3bd3983f1/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10856,7 +10988,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -10875,7 +11007,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-mood/78367bf48ccdba501d0d014a10c21031/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10883,7 +11015,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -10909,7 +11041,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-plus-drama/e37251ec2aac8f6c98f75cd0fa37cd28/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:58+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -10938,7 +11070,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -10962,7 +11094,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -10981,7 +11113,7 @@
           "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -10989,7 +11121,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -11014,7 +11146,7 @@
           "url": "https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         },
         {
@@ -11022,7 +11154,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -11047,7 +11179,7 @@
           "url": "https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11071,7 +11203,7 @@
           "url": "https://hms.pfs.gdn/hms/v1/broadcast/hlmvmp2hfriode891/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11143,7 +11275,7 @@
           "url": "https://live.miracleonline.org/hls/miracle1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11172,7 +11304,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -11191,8 +11323,8 @@
           "url": "https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8",
           "source": "arabic",
           "status": "unavailable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
-          "consecutive_failures": 49
+          "checked_at": "2026-12-30T20:15:36+00:00",
+          "consecutive_failures": 50
         }
       ],
       "active": true,
@@ -11220,7 +11352,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -11239,7 +11371,7 @@
           "url": "https://mojhls.wns.live/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11287,7 +11419,7 @@
           "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:00+00:00",
+          "checked_at": "2026-12-30T20:15:35+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11311,7 +11443,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11335,7 +11467,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:54:59+00:00",
+          "checked_at": "2026-12-30T20:15:34+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11359,7 +11491,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:00+00:00",
+          "checked_at": "2026-12-30T20:15:35+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11383,7 +11515,7 @@
           "url": "https://pbc.furrera.ps/musawahd/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0,
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
         }
@@ -11408,7 +11540,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/music_il/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:35+00:00",
           "consecutive_failures": 0
         },
         {
@@ -11416,7 +11548,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:00+00:00",
+          "checked_at": "2026-12-30T20:15:35+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -11538,7 +11670,7 @@
           "source": "curated",
           "origin": "admn-live-cdn-lb; public NatGeo Abu Dhabi source, runner timed out on 2026-11-19",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0
         },
         {
@@ -11546,7 +11678,7 @@
           "source": "curated",
           "origin": "National Geographic Abu Dhabi public listing; unverified in current GitHub runner",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:00+00:00",
+          "checked_at": "2026-12-30T20:15:35+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11575,8 +11707,32 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
+    },
+    {
+      "id": "nbn-lb-sd",
+      "name": "NBN (480p)",
+      "logo": "https://i.imgur.com/EefFcIk.png",
+      "categories": [
+        "arabic",
+        "general"
+      ],
+      "scopes": [
+        "arabic"
+      ],
+      "streams": [
+        {
+          "url": "https://93-115-18-51.nip.io/playback/live.m3u8",
+          "source": "arabic",
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:36+00:00",
+          "consecutive_failures": 0
+        }
+      ],
+      "active": true,
+      "missing_cycles": 0,
+      "availability": "reachable"
     },
     {
       "id": "nessmaeljadida-tn-sd",
@@ -11599,7 +11755,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -11623,7 +11779,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 42,
+      "missing_cycles": 43,
       "availability": "inactive"
     },
     {
@@ -11666,7 +11822,7 @@
           "url": "http://85.237.89.159:3342/ar-s/Nick-jr/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -11839,7 +11995,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 42,
+      "missing_cycles": 43,
       "availability": "inactive"
     },
     {
@@ -11882,7 +12038,7 @@
           "url": "http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12218,7 +12374,7 @@
           "url": "http://85.237.89.159:3342/ar-s/OSN-Nick-Toons-HD/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12266,14 +12422,23 @@
         {
           "url": "https://live.kwikmotion.com/sbrksanedaradiolive/srpksanedaradio/playlist.m3u8",
           "source": "arabic",
-          "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
-          "consecutive_failures": 0
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:37+00:00",
+          "consecutive_failures": 1
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/14/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:36+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "reachable"
+      "availability": "unverified"
     },
     {
       "id": "niledrama-eg-sd",
@@ -12292,7 +12457,7 @@
           "url": "http://185.9.2.18/chid_352/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:36+00:00",
           "consecutive_failures": 0,
           "referrer": "https://entv.dz/",
           "user_agent": "Mozilla/5.0 (Windows NT 10.0 Win64 x64) AppleWebKit/537.36 (KHTML like Gecko) Chrome/109.0.0.0 Safari/537.36"
@@ -12341,14 +12506,14 @@
         {
           "url": "https://nogoumtv.nrpstream.com/hls/stream.m3u8",
           "source": "arabic",
-          "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "reachable"
     },
     {
       "id": "now14-il-sd",
@@ -12366,7 +12531,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         },
         {
@@ -12374,7 +12539,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -12447,7 +12612,7 @@
           "url": "https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:01+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12471,7 +12636,7 @@
           "url": "https://partneta.cdn.mgmlcdn.com/omantv/smil:omantv.stream.smil/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12495,7 +12660,7 @@
           "url": "https://partwota.cdn.mgmlcdn.com/omcultural/smil:omcultural.stream.smil/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12519,7 +12684,7 @@
           "url": "https://partwota.cdn.mgmlcdn.com/omlive/smil:omlive.stream.smil/chunklist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12567,7 +12732,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_1/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12591,7 +12756,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_2/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         },
         {
@@ -12599,7 +12764,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -12624,7 +12789,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_doco/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         },
         {
@@ -12632,7 +12797,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -12657,7 +12822,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0
         },
         {
@@ -12665,7 +12830,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -12762,7 +12927,7 @@
           "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12791,7 +12956,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -12810,7 +12975,7 @@
           "url": "https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:37+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12839,7 +13004,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -12863,7 +13028,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -12887,7 +13052,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -12906,7 +13071,7 @@
           "url": "https://otv.hibridcdn.net/otv/tv_abr/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:02+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12954,7 +13119,7 @@
           "url": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -12978,7 +13143,7 @@
           "url": "https://pbc.furrera.ps/palestinelivehd/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0,
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
         }
@@ -13003,7 +13168,7 @@
           "url": "https://pbc.furrera.ps/palestinehd/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0,
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.131 Safari/537.36"
         },
@@ -13012,7 +13177,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -13037,7 +13202,7 @@
           "url": "https://live.paltodaytv.com/paltv/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -13061,7 +13226,7 @@
           "url": "https://d6izdil55uftn.cloudfront.net/out/v1/0a06d1d6377c47edbd48721ed724bd08/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:38+00:00",
           "consecutive_failures": 0
         },
         {
@@ -13069,7 +13234,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:03+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -13094,7 +13259,7 @@
           "url": "https://tv.patefona.com/tv/live.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -13238,7 +13403,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14192,7 +14357,7 @@
           "url": "https://cdn.bestream.io/prime/prime.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14200,7 +14365,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14225,7 +14390,7 @@
           "url": "https://svs.itworkscdn.net/pulse95live/pulse96/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14249,7 +14414,7 @@
           "url": "https://live.kwikmotion.com/qtv1live/qtv1.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14257,7 +14422,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14282,7 +14447,7 @@
           "url": "https://live.kwikmotion.com/qtv2live/qtv2.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14290,7 +14455,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14315,7 +14480,7 @@
           "url": "https://qatartv.akamaized.net/hls/live/20000612/qtvquran/master.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14339,7 +14504,7 @@
           "url": "https://googlecdn1.alkassdigital.net/livestream/qbc4/main.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14347,7 +14512,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14372,7 +14537,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx004/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:39+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14395,14 +14560,14 @@
         {
           "url": "http://streaming.zaytonatube.com:8080/radioalbalad/radioalbalad/playlist.m3u8",
           "source": "arabic",
-          "status": "unavailable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
-          "consecutive_failures": 1
+          "status": "reachable",
+          "checked_at": "2026-12-30T20:15:40+00:00",
+          "consecutive_failures": 0
         }
       ],
       "active": true,
       "missing_cycles": 0,
-      "availability": "unverified"
+      "availability": "reachable"
     },
     {
       "id": "radiofannjordanstudio-jo-sd",
@@ -14420,7 +14585,7 @@
           "url": "http://45.63.116.205/hls2/stream1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14444,7 +14609,7 @@
           "url": "http://45.63.116.205/hls4/stream1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:04+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14468,7 +14633,7 @@
           "url": "https://mn-nl.mncdn.com/palabroad/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14492,7 +14657,7 @@
           "url": "https://cloud.streamingconnect.tv/hls/rasdtv2/rasdtv.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14516,7 +14681,7 @@
           "url": "https://d2dffl3588mvfk.cloudfront.net/out/v1/d8e15050ca4148aab0ee387a5e2eb46b/index_1.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14540,7 +14705,7 @@
           "url": "https://live.kwikmotion.com/redtvlive/redtv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14612,7 +14777,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/ROJAVA_HD/HLS/ROJAVA_HD.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14636,7 +14801,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/RONAHI_TV/HLS/RONAHI_TV.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14684,7 +14849,7 @@
           "url": "https://rotana.hibridcdn.net/rotananet/cinemamasr_net-7Y83PP5adWixDF93/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "referrer": "https://rotana.net/"
         }
@@ -14709,7 +14874,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14717,7 +14882,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14742,7 +14907,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_classic/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14750,7 +14915,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -14759,7 +14924,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14784,7 +14949,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_clip/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14792,7 +14957,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14817,7 +14982,7 @@
           "url": "https://rotana.hibridcdn.net/rotananet/comedy_net-7Y83PP5adWixDF93/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "referrer": "https://rotana.net/"
         }
@@ -14842,7 +15007,7 @@
           "url": "https://rotana.hibridcdn.net/rotananet/drama_net-7Y83PP5adWixDF93/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "referrer": "https://rotana.net/"
         }
@@ -14867,7 +15032,7 @@
           "url": "https://rotana.hibridcdn.net/rotananet/khaleejiya_net-7Y83PP5adWixDF93/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:40+00:00",
           "consecutive_failures": 0,
           "referrer": "https://rotana.net/"
         }
@@ -14892,7 +15057,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_music/live.livx/playlist.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -14900,7 +15065,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -14925,7 +15090,7 @@
           "url": "http://45.63.116.205/hls/stream1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14949,7 +15114,7 @@
           "url": "http://45.63.116.205/hls3/stream1.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:05+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -14978,7 +15143,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 14,
+      "missing_cycles": 15,
       "availability": "inactive"
     },
     {
@@ -14997,7 +15162,7 @@
           "url": "https://rt-arb.rttv.com/dvr/rtarab/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -15005,7 +15170,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -15030,7 +15195,7 @@
           "url": "http://213.91.179.28:8000/play/a0bw",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0,
           "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.3"
         }
@@ -15127,7 +15292,7 @@
           "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -15135,7 +15300,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -15160,7 +15325,7 @@
           "url": "https://svs.itworkscdn.net/sat7arabiclive/sat7arabic.smil/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15186,7 +15351,7 @@
           "url": "https://svs.itworkscdn.net/sat7kidslive/sat7kids.smil/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15210,7 +15375,7 @@
           "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thaqafeyyah/28c0d2a20dbf1dc049ce15d3973f494b/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15234,8 +15399,17 @@
           "url": "https://live.kwikmotion.com/sbrksasaudiaradiolive/srpksasaudiaradio/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/11/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:41+00:00",
+          "consecutive_failures": 1,
+          "stale_cycles": 0
         }
       ],
       "active": true,
@@ -15258,7 +15432,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/savri/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15282,7 +15456,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/1.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:41+00:00",
           "consecutive_failures": 0
         },
         {
@@ -15290,8 +15464,17 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0,
+          "stale_cycles": 0
+        },
+        {
+          "url": "https://aloula-redirect.vercel.app/1/playlist.m3u8",
+          "source": "free_tv",
+          "origin": "sorted_arabic",
+          "status": "unavailable",
+          "checked_at": "2026-12-30T20:15:41+00:00",
+          "consecutive_failures": 1,
           "stale_cycles": 0
         }
       ],
@@ -15315,7 +15498,7 @@
           "url": "http://31.14.41.69:8080/hls/sensesonline/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15339,7 +15522,7 @@
           "url": "https://43869de4e1a0d641.servers.dvcloud.tv/hls/al_aqsa_channel/6udfi7v8a3eof6nlps6e9ovfrs65c7l7.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0,
           "referrer": "https://www.alaqsanet.news/"
         }
@@ -15364,7 +15547,7 @@
           "url": "https://streaming.zaytonatube.com:8081/ShababFM/shabab/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15388,7 +15571,7 @@
           "url": "https://stream.shams.tv/hls/stream.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15412,7 +15595,7 @@
           "url": "https://svs.itworkscdn.net/smc2live/smc2tv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15436,7 +15619,7 @@
           "url": "https://svs.itworkscdn.net/smcradiolive/smcradiolive/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15460,7 +15643,7 @@
           "url": "https://live.kwikmotion.com/smcquranlive/quranradiolive/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15484,7 +15667,7 @@
           "url": "https://svs.itworkscdn.net/smc4sportslive/smc4tv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         },
         {
@@ -15492,7 +15675,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:06+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         },
@@ -15501,7 +15684,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -15526,7 +15709,7 @@
           "url": "https://live.kwikmotion.com/smc1live/smc1tv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15550,7 +15733,7 @@
           "url": "https://1247634592.rsc.cdn77.org/1247634592/playlist.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15598,7 +15781,7 @@
           "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15622,7 +15805,7 @@
           "url": "https://stream.skynewsarabia.com/ott/ott.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -15630,7 +15813,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -15655,7 +15838,7 @@
           "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -15679,7 +15862,7 @@
           "url": "https://stream.skynewsarabia.com/vertical/vertical.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:42+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17000,7 +17183,7 @@
           "url": "https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "referrer": "https://spacetoon.com"
         }
@@ -17103,7 +17286,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17127,7 +17310,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17170,7 +17353,7 @@
           "url": "https://136044159.r.cdnsun.net/storychannel.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17194,7 +17377,7 @@
           "url": "https://cdn-globecast.akamaized.net/live/eds/sudan_tv/hls_roku/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17410,7 +17593,7 @@
           "url": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -17418,7 +17601,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -17448,7 +17631,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17468,7 +17651,7 @@
           "url": "https://stream.starmenajo.com/hls/app/live/ts:fhd.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17492,7 +17675,7 @@
           "url": "https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17521,7 +17704,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17564,7 +17747,7 @@
           "url": "https://kilolink.pulsarstarsolutions.com/live/smil:tanasuhtv.smil/manifest.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -17572,7 +17755,7 @@
           "source": "free_tv",
           "origin": "adeel_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -17597,7 +17780,7 @@
           "url": "https://shd-amg-fast.edgenextcdn.net/tx002/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         },
         {
@@ -17605,7 +17788,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:07+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -17635,7 +17818,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17678,7 +17861,7 @@
           "url": "https://cdn.catiacast.video/abr/ed8f807e2548db4507d2a6f4ba0c4a06/playlist.m3u8",
           "source": "arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17707,7 +17890,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17726,7 +17909,7 @@
           "url": "https://strhlslb01.streamakaci.tv/str_tchad_tchad/str_tchad_multi/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17779,7 +17962,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17803,7 +17986,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -17846,7 +18029,7 @@
           "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/the_israeli_network/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -17894,7 +18077,7 @@
           "url": "https://m3u8-byte.alwaysdata.net/live/3.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 20
         },
         {
@@ -17902,7 +18085,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:43+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -18311,7 +18494,7 @@
           "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18364,7 +18547,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -18383,7 +18566,7 @@
           "url": "https://alpha.tv.online.tm/hls/ch007.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -18391,7 +18574,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -18421,7 +18604,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 36,
+      "missing_cycles": 37,
       "availability": "inactive"
     },
     {
@@ -18469,7 +18652,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -18488,7 +18671,7 @@
           "url": "http://185.9.2.18/chid_347/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:08+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18517,7 +18700,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -18608,7 +18791,7 @@
           "url": "https://utviraqi-live.lg.mncdn.com/utviraqi-live/64c80359/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -18616,7 +18799,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -18665,7 +18848,7 @@
           "url": "https://d1yd8hohnldm33.cloudfront.net/out/v1/19dee23c2cc24f689bd4e1288661ee0c/index_2.m3u8",
           "source": "israeli",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18689,7 +18872,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/vamos/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         },
         {
@@ -18697,7 +18880,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -18722,7 +18905,7 @@
           "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18746,7 +18929,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva_plus/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18770,7 +18953,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/viva/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18794,7 +18977,7 @@
           "url": "https://svs.itworkscdn.net/vdltvlive/vdltv.smil/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18818,7 +19001,7 @@
           "url": "https://alwasattv.hibridcdn.net/alwasattv/alwasat_abr/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:44+00:00",
           "consecutive_failures": 0,
           "referrer": "https://alwasat.ly/"
         }
@@ -18843,7 +19026,7 @@
           "url": "https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18867,7 +19050,7 @@
           "url": "https://svs.itworkscdn.net/smcwatarlive/smcwatar/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18891,7 +19074,7 @@
           "url": "http://htvint.mada.ps:8889/orient/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -18899,7 +19082,7 @@
           "source": "free_tv",
           "origin": "nexonic_arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -18924,7 +19107,7 @@
           "url": "https://htvmada.mada.ps:4443/wattan/index.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:11+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18948,7 +19131,7 @@
           "url": "https://stream.badinan.xyz/welat/tv/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -18997,7 +19180,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -19005,7 +19188,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -19030,7 +19213,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yalduti_songs/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -19068,7 +19251,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -19087,7 +19270,7 @@
           "url": "https://video.yementdy.tv/hls/yementoday.m3u8",
           "source": "arabic",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -19111,7 +19294,7 @@
           "url": "https://r.il.cdn-redge.media/livehls/oil/freetv/live/yoyo/live.livx/playlist.m3u8",
           "source": "israeli",
           "status": "redirect_unchecked",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -19119,7 +19302,7 @@
           "source": "free_tv",
           "origin": "israel_il90",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:09+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -19144,7 +19327,7 @@
           "url": "https://hlspackager.akamaized.net/live/DB/ZAGROS_TV/HLS/ZAGROS_TV.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -19152,7 +19335,7 @@
           "source": "free_tv",
           "origin": "free_tv",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -19177,7 +19360,7 @@
           "url": "https://fl1002.bozztv.com/gf-zarintv/index.m3u8",
           "source": "arabic",
           "status": "unknown",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -19201,7 +19384,7 @@
           "url": "https://amg01117-amg01117c7-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c7-amgplt0643/playlist.m3u8?ads.appname=[APP_NAME]&ads.appstoreurl=[APP_STOREURL]&ads.appversion=[APP_VERSION]&ads.bundleid=[APP_BUNDLE]&ads.country=[COUNTRY]&ads.deviceid=[DEVICE_ID]&ads.devicemake=[DEVICE_MAKE]&ads.devicemodel=[DEVICE_MODEL]&ads.devicetype=[DEVICE_TYPE]&ads.dmake=[DEVICE_MAKE]&ads.donotsell=[DNS]&ads.fck=[FCK]&ads.gdpr=[GDPR]&ads.gdprconsent=[GDPR_CONSENT]&ads.givn=[NONCE]&ads.hoteltype=[HOTEL_TYPE]&ads.ifa=[IFA]&ads.ifatype=[IFA_TYPE]&ads.ip=[IP]&ads.lat=[LMT]&ads.targetad=[TARGETAD_ALLOWED]&ads.ua=[UA]&ads.usprivacy=[US_PRIVACY]&ads.viewsize=[VIEWSIZE]&coppa=0&network_name=REPLACE_ME",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         }
       ],
@@ -19225,7 +19408,7 @@
           "url": "https://amg01117-amg01117c8-amgplt0643.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01117-amg01117c8-amgplt0643/playlist.m3u8",
           "source": "arabic",
           "status": "reachable",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0
         },
         {
@@ -19233,7 +19416,7 @@
           "source": "free_tv",
           "origin": "sorted_arabic",
           "status": "restricted_or_unknown",
-          "checked_at": "2026-12-30T07:55:10+00:00",
+          "checked_at": "2026-12-30T20:15:45+00:00",
           "consecutive_failures": 0,
           "stale_cycles": 0
         }
@@ -19263,7 +19446,7 @@
         }
       ],
       "active": false,
-      "missing_cycles": 5,
+      "missing_cycles": 6,
       "availability": "inactive"
     },
     {
@@ -19302,10 +19485,10 @@
   "kids_archived_unplayable_count": 24,
   "kids_quarantined_count": 58,
   "summary": {
-    "total": 752,
-    "active": 638,
-    "reachable_http": 352,
-    "multi_source": 101
+    "total": 754,
+    "active": 640,
+    "reachable_http": 354,
+    "multi_source": 112
   },
   "fetched_sources": [
     "arabic",
